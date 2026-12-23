@@ -1,0 +1,877 @@
+* {
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    /* font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings: "wdth" 100; */
+}
+
+body {
+    margin: 0;
+    height: 2000px;
+}
+
+.container {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+.clear {
+    clear: both;
+}
+
+.line-height {
+    line-height: 35px;
+}
+
+/* Navbar Style */
+.nav {
+    background-color: oklch(96.9% .016 293.756);
+    padding: 5px;
+    border: 1px solid oklch(89.4% .057 293.283);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 20;
+}
+
+.nav .logo i {
+    float: left;
+    background-color: oklch(60.6% .25 292.717);
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 6px;
+    text-align: center;
+    color: white;
+    padding: 10px 0;
+    margin-top: 12px;
+    margin-right: 10px;
+}
+
+.nav .logo h2 {
+    float: left;
+}
+
+.nav .links {
+    margin-top: 10px;
+}
+
+.nav .links ul {
+    list-style: none;
+}
+
+.nav .links ul li {
+    float: left;
+    margin-right: 30px;
+}
+
+.nav .links ul li a {
+    text-decoration: none;
+    color: black;
+    border-bottom: 3px solid transparent;
+    transition: border-bottom 0.5s;
+}
+
+.nav .links ul li a:hover {
+    border-bottom: 3px solid oklch(60.6% .25 292.717);
+    color: oklch(60.6% .25 292.717);
+}
+
+/* Home Style */
+
+.home {
+    margin-top: 200px;
+}
+
+.home .img-part {
+    width: 50%;
+    padding: 20px;
+    border: 2px solid oklch(70.7% .022 261.325);
+    border-radius: 20px;
+    position: relative;
+}
+
+.home .img-part img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.home .img-part span {
+    background-color: oklch(60.6% .25 292.717);
+    color: white;
+    padding: 8px;
+    border-radius: 35px;
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    font-size: 12px;
+    font-weight: 700;
+    width: 71px;
+}
+
+.product {
+    width: 50%;
+    padding-left: 50px;
+}
+
+.product .information-product .detail span {
+    background-color: oklch(70.2% .183 293.541);
+    border-radius: 25px;
+    margin-right: 10px;
+    padding: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.product .information-product h1 {
+    font-size: 45px;
+}
+
+.product .information-product h1 span {
+    color: oklch(60.6% .25 292.717);
+}
+
+.product .information-product p {
+    font-size: 20px;
+}
+
+.product .price-product .s1 {
+    font-size: 35px;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.product .price-product .s2 {
+    font-size: 23px;
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.product .price-product .s3 {
+    background-color: oklch(93.6% .032 17.717);
+    color: oklch(57.7% .245 27.325);
+    padding: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 20px;
+    position: relative;
+    bottom: 4px;
+}
+
+.product .cart-product {
+    margin-top: 35px;
+}
+
+.product .cart-product button {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 15px;
+    border-radius: 35px;
+    width: 97%;
+    margin: 0 auto;
+    transition: all 0.2s;
+}
+
+.product .cart-product .btn1 {
+    background-color: oklch(60.6% .25 292.717);
+    color: white;
+    border: transparent;
+    margin-bottom: 20px;
+}
+
+.product .cart-product .btn2 {
+    background-color: white;
+    border: 2px solid oklch(87.2% .01 258.338);
+}
+
+.product .cart-product button i {
+    position: relative;
+    right: 6px;
+}
+
+.product .cart-product button:hover {
+    width: 100%;
+    font-size: 19px;
+}
+
+/* Specifications Style */
+.Specifications {
+    background-color: oklch(96.9% .016 293.756);
+    margin-top: 150px;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.Specifications .text {
+    margin-bottom: 65px;
+    line-height: 20px;
+}
+
+.Specifications .text h2 {
+    font-size: 35px;
+}
+
+.Specifications .text span {
+    color: oklch(60.6% .25 292.717);
+}
+
+.Specifications .text p {
+    font-size: 20px;
+}
+
+
+.Specifications .cards {
+    position: relative;
+}
+
+.Specifications .cards .card {
+    background-color: white;
+    width: 31%;
+    padding: 30px;
+    border: 1px solid oklch(87.2% .01 258.338);
+    border-radius: 20px;
+    display: inline-block;
+    margin: 10px;
+    transition: all .3s;
+    position: relative;
+    top: 0;
+}
+
+.Specifications .cards .card:hover {
+    box-shadow: 0 10px 25px oklch(0% 0 0 / 8%);
+    top: -10px;
+}
+
+.Specifications .cards .card .logo {
+    background-color: oklch(94.3% .029 294.588);
+    width: 20%;
+    padding: 15px 0;
+    border-radius: 15px;
+}
+.Specifications .cards .card .logo-2 {
+    background-color: oklch(95.6% .045 203.388);
+}
+.Specifications .cards .card .logo-3 {
+    background-color: oklch(95% .052 163.051)
+}
+.Specifications .cards .card .logo-4 {
+    background-color: oklch(95.4% .038 75.164);
+}
+.Specifications .cards .card .logo-5 {
+    background-color: oklch(95.1% .026 236.824);
+}
+.Specifications .cards .card .logo-6 {
+    background-color: oklch(94.1% .03 12.58);
+}
+
+.Specifications .cards .card .logo i {
+    font-size: 30px;
+}
+
+.Specifications .cards .card .p1 {
+    text-align: start;
+    color: oklch(60.6% .25 292.717);
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.Specifications .cards .card h3 {
+    text-align: start;
+    font-size: 25px;
+    margin: 0;
+}
+
+.Specifications .cards .card .p2 {
+    text-align: start;
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+.Specifications .cards .card hr {
+    margin: 25px 0;
+}
+
+.Specifications .cards .card span.num {
+    display: block;
+    text-align: start;
+    color: #6b4ea0;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.Specifications .cards .card span.para {
+    display: block;
+    text-align: start;
+    color: #777;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.Specifications .sec {
+    background-color: oklch(54.1% .281 293.009);
+    height: 170px;
+    width: 73%;
+    text-align: left;
+    border-radius: 20px;
+    margin: 30px auto;
+}
+
+.Specifications .sec .p1 {
+    margin: 30px 0 10px 30px;
+    color: oklch(89.4% .057 293.283);
+    font-weight: 800;
+    font-size: 17px;
+}
+
+.Specifications .sec h3 {
+    font-size: 30px;
+    color: white;
+    margin: 0 0 0 30px;
+}
+
+.Specifications .sec .p2 {
+    color: oklch(94.3% .029 294.588);
+    margin-left: 30px;
+}
+
+.Specifications .sec button {
+    font-size: 16px;
+    padding: 17px 50px;
+    border-radius: 30px;
+    background-color: white;
+    border: none;
+    margin: 58px 35px;
+    color: oklch(49.1% .27 292.581);
+    transition: all .2s;
+}
+.Specifications .sec button:hover{
+    background-color: oklch(94.215% 0.01032 310.795);
+}
+
+/* Rating & Reviews Style */
+
+.Reviews {
+    margin-top: 150px;
+    text-align: center;
+}
+
+.Reviews .head {
+    font-size: 25px;
+    line-height: 0.7;
+}
+
+.Reviews .head h2 span {
+    color: oklch(54.1% .281 293.009);
+}
+
+.Reviews .head p {
+    font-size: 20px;
+}
+
+
+
+
+.Reviews .content-review .column1 {
+    border: 1px solid oklch(92.8% .006 264.531);
+    border-radius: 20px;
+    width: 30%;
+    margin: 50px 0;
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.Reviews .content-review .column1 .r1 {
+    padding: 10px;
+    margin: 35px 70px;
+}
+
+.Reviews .content-review .column1 .r2 {
+    margin: 0 20px 20px;
+    line-height: 35px;
+}
+
+.Reviews .content-review .column1 .r2 .l1 {
+    display: inline-block;
+    background-color: oklch(92.8% .006 264.531);
+    width: 65%;
+    height: 10px;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.Reviews .content-review .column1 .r2 .l2 {
+    background-color: oklch(79.5% .184 86.047);
+    width: 78%;
+    height: 10px;
+    border-radius: 10px;
+}
+
+.Reviews div hr {
+    width: 80%;
+}
+
+.Reviews .content-review .column1 .r3 {
+    margin: 30px 10px;
+    margin-bottom: 20px;
+}
+
+.Reviews .content-review .column1 .r3 .num1 {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+.Reviews .content-review .column1 .r3 .num2 {
+    margin-right: 30px;
+}
+
+.Reviews .content-review .column1 h5 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.Reviews .content-review .column1 p {
+    font-size: 13px;
+}
+
+
+
+.Reviews .content-review .column2 {
+    width: 67%;
+    margin: 50px 0;
+}
+
+
+
+.Reviews .content-review .column2 .section1 {
+    border: 1px solid oklch(92.8% .006 264.531);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+
+
+.Reviews .content-review .column2 .person {
+    width: 60%;
+}
+
+.Reviews .content-review .column2 .person .image {
+    width: 50px;
+    height: 50px;
+    margin-right: 12px;
+}
+
+.Reviews .content-review .column2 .person .image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.Reviews .content-review .column2 .person .details {
+    line-height: 0.5;
+}
+
+.Reviews .content-review .column2 .person .details h5 {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.Reviews .content-review .column2 .person .details p {
+    font-size: 12px;
+}
+
+
+
+.Reviews .content-review .column2 .duration {
+    width: 35%;
+    text-align: right;
+}
+
+.Reviews .content-review .column2 .duration .d1 {
+    display: inline-block;
+    background-color: oklch(94.3% .029 294.588);
+    color: oklch(54.1% .281 293.009);
+    font-size: 10px;
+    padding: 5px 8px;
+    border-radius: 15px;
+}
+
+.Reviews .content-review .column2 .duration .d2 {
+    font-size: 11px;
+    color: oklch(55.1% .027 264.364);
+    margin-top: 8px;
+}
+
+
+.Reviews .content-review .column2 .section1 .text {
+    width: 100%;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.Reviews .content-review .column2 .section1 .text p {
+    margin: 0;
+    font-size: 15px;
+}
+
+
+
+.Reviews .content-review .column2 .load {
+    display: block;
+    background-color: oklch(60.6% .25 292.717);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 30px auto;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all .2s;
+    cursor: pointer;
+}
+
+.Reviews .content-review .column2 .load:hover {
+    background-color: white;
+    color: oklch(60.6% .25 292.717);
+    border: 1px solid oklch(60.6% .25 292.717);
+}
+
+/* Related Products Style */
+.related-products {
+    padding: 80px 0;
+    background-color: oklch(96.9% .016 293.756);
+    text-align: center;
+}
+
+.related-head {
+    margin-bottom: 45px;
+}
+
+.related-head h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.related-head h2 span {
+    color: oklch(60.6% .25 292.717);
+}
+
+.related-head p {
+    color: oklch(55.1% .027 264.364);
+    font-size: 16px;
+}
+
+/* Product Cards */
+
+.product-card {
+    width: 23%;
+    margin-right: 2%;
+    background-color: white;
+    border: 1px solid oklch(92.8% .006 264.531);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: left;
+    transition: all .3s;
+}
+
+.product-card:nth-child(4) {
+    margin-right: 0;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px oklch(0% 0 0 / 8%);
+}
+
+/* Product Image */
+
+.product-image {
+    height: 200px;
+    background-color: oklch(96.7% .003 264.542);
+    position: relative;
+    text-align: center;
+    padding: 15px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.product-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: oklch(94.3% .029 294.588);
+    color: oklch(54.1% .281 293.009);
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Product Information */
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.product-info p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: oklch(55.1% .027 264.364);
+    min-height: 65px;
+}
+
+.product-bottom {
+    margin-top: 15px;
+}
+
+.product-bottom h4 {
+    display: inline-block;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.product-bottom button {
+    float: right;
+    background-color: oklch(60.6% .25 292.717);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 13px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.product-bottom button:hover {
+    background-color: oklch(54.1% .281 293.009);
+}
+
+/* View All Button */
+
+.view-accessories {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 13px 30px;
+    border: 1px solid oklch(60.6% .25 292.717);
+    border-radius: 25px;
+    color: oklch(60.6% .25 292.717);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.view-accessories:hover {
+    background-color: oklch(60.6% .25 292.717);
+    color: white;
+}
+
+
+
+
+/* Footer */
+
+.footer {
+    background-color: oklch(20.8% .042 265.755);
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-content {
+    padding-bottom: 40px;
+    border-bottom: 1px solid oklch(37.3% .034 259.733);
+}
+
+/* About */
+
+.footer-about {
+    width: 25%;
+    margin-right: 0;
+}
+
+.footer-about .logo {
+    margin-bottom: 22px;
+}
+
+.footer-about .logo-icon {
+    display: inline-block;
+    background-color: oklch(60.6% .25 292.717);
+    color: white;
+    width: 38px;
+    height: 38px;
+    line-height: 38px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.footer-about .logo h2 {
+    display: inline-block;
+    font-size: 20px;
+    margin: 0;
+    vertical-align: 8px;
+}
+
+.footer-about p {
+    color: oklch(80.5% .015 264.531);
+    font-size: 14px;
+    line-height: 1.8;
+    padding-right: 25px;
+    margin-bottom: 22px;
+}
+
+/* Social Icons */
+
+.footer-about .social a {
+    display: inline-block;
+    width: 38px;
+    height: 38px;
+    line-height: 38px;
+    text-align: center;
+    background-color: oklch(27.8% .033 256.848);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 10px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.footer-about .social a:hover {
+    background-color: oklch(60.6% .25 292.717);
+}
+
+/* Footer Links */
+
+.footer-links {
+    width: 25%;
+}
+
+.footer-links h3 {
+    font-size: 16px;
+    margin: 5px 0 25px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 15px;
+}
+
+.footer-links ul li a {
+    color: oklch(80.5% .015 264.531);
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.footer-links ul li a:hover {
+    color: white;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    float: left;
+    color: oklch(80.5% .015 264.531);
+    font-size: 13px;
+    margin: 15px 0 0;
+}
+
+/* Payment Methods */
+
+.footer-bottom .payments {
+    float: right;
+}
+
+.footer-bottom .payments span {
+    display: inline-block;
+    background-color: white;
+    height: 40px;
+    min-width: 65px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 8px;
+    margin-left: 15px;
+}
+
+.footer-bottom .paypal {
+    color: #174b8c;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.footer-bottom .visa {
+    color: #173b9b;
+    font-size: 20px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.footer-bottom .mastercard {
+    position: relative;
+    width: 48px;
+}
+
+.footer-bottom .mastercard i,
+.footer-bottom .mastercard b {
+    display: inline-block;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    top: 10px;
+}
+
+.footer-bottom .mastercard i {
+    background-color: #eb001b;
+    left: 10px;
+}
+
+.footer-bottom .mastercard b {
+    background-color: #f79e1b;
+    right: 10px;
+    opacity: .9;
+}
+
+.footer-bottom .clear {
+    clear: both;
+}
